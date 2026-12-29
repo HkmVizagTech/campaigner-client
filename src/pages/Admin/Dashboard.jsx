@@ -31,6 +31,7 @@ import {
   Medal,
 } from "lucide-react";
 import api from "@/api/api";
+import BrickPrintingSync from "@/components/utils/BrickPrintingSync";
 import { useDispatch, useSelector } from "react-redux";
 import { getCampainer } from "@/store/campaigners/campaigners.service";
 import {
@@ -226,6 +227,8 @@ export default function Dashboard() {
           </Card>
         ))}
       </div>
+
+      {details?.role === "admin" && <BrickPrintingSync />}
 
       <Card>
         <CardHeader>
